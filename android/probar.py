@@ -120,7 +120,7 @@ else:
     toca('^Empezar$')
 espera('Pausa')
 foto('3-cronometro')
-antes = lleva()
+antes, inicio = lleva(), time.monotonic()
 
 tecla('SLEEP')
 time.sleep(12)
@@ -129,8 +129,17 @@ aviso = shell('dumpsys notification --noredact')
 comprueba(PAQUETE in aviso and 'Entrenamiento en curso' in aviso, 'No hay aviso del entrenamiento')
 tecla('WAKEUP')
 shell('wm dismiss-keyguard')
-despues = lleva()
-comprueba(despues - antes >= 12, f'El cronómetro se detuvo con la pantalla apagada: {antes} s y {despues} s')
+# Recién encendida, Android puede dar todavía el texto de antes: se lee de nuevo hasta que coincida con el reloj.
+for _ in range(10):
+    pasaron = int(time.monotonic() - inicio)
+    despues = lleva()
+    if despues - antes >= pasaron - 2:
+        break
+    time.sleep(1)
+comprueba(
+    despues - antes >= pasaron - 2,
+    f'El cronómetro se detuvo con la pantalla apagada: pasaron {pasaron} s y contó {despues - antes}',
+)
 foto('4-al-encender')
 
 shell(f'am force-stop {PAQUETE}')
