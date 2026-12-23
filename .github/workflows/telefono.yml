@@ -1,4 +1,4 @@
-# Entrena con la app en tres emuladores: al publicar una versión, con el mismo APK que se descarga la gente.
+# Entrena con la app en cuatro emuladores: al publicar una versión, con el mismo APK que se descarga la gente.
 name: Prueba en Android
 
 on:
@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api: [26, 31, 35]
+        api: [26, 33, 34, 35]
     steps:
       - uses: actions/checkout@v7
       - name: El APK que se descarga la gente
