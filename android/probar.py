@@ -42,6 +42,14 @@ def en_pantalla():
     return visto
 
 
+def falla(problema):
+    """Termina con una foto, los errores del teléfono y por qué Android cerró la app, si la cerró."""
+    foto('fallo')
+    print(shell('logcat -d -b crash'))
+    print(shell(f'dumpsys activity exit-info {PAQUETE}'))
+    sys.exit(problema)
+
+
 def espera(patron, tipo='', segundos=90):
     """El primer texto que calce con `patron` y su centro."""
     limite = time.monotonic() + segundos
@@ -51,9 +59,7 @@ def espera(patron, tipo='', segundos=90):
             if clase.endswith(tipo) and re.search(patron, texto):
                 return texto, centro
         if time.monotonic() > limite:
-            foto('fallo')
-            print(shell('logcat -d -t 80 AndroidRuntime:E chromium:E *:S'))
-            sys.exit(f'No apareció «{patron}». En pantalla: {[texto for _, texto, _ in visto][:40]}')
+            falla(f'No apareció «{patron}». En pantalla: {[texto for _, texto, _ in visto][:40]}')
         time.sleep(1)
 
 
@@ -74,10 +80,9 @@ def abre():
     shell(f'am start -W -n {PAQUETE}/.MainActivity')
 
 
-def comprueba(bien, falla):
+def comprueba(bien, problema):
     if not bien:
-        foto('fallo')
-        sys.exit(falla)
+        falla(problema)
 
 
 def lleva():
