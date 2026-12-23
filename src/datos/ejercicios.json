@@ -1,0 +1,1033 @@
+{
+  "flexion": {
+    "nombre": "Flexiones",
+    "corto": "flexiones",
+    "grupo": "Empuje",
+    "trabaja": "Pecho, hombros y tríceps",
+    "segundosPorRep": 1.7,
+    "pasos": [
+      "Manos un poco más abiertas que los hombros y a la altura del pecho. Cuerpo recto de cabeza a talones.",
+      "Aprieta glúteos y abdomen antes de bajar.",
+      "Baja hasta que el pecho casi toque el piso, con los codos a unos 45° del cuerpo.",
+      "Empuja el piso y estira los brazos del todo."
+    ],
+    "errores": [
+      "Dejar caer la cadera o subirla en pico.",
+      "Bajar a medias: en una prueba esa repetición no vale.",
+      "Abrir los codos en cruz: castiga el hombro."
+    ],
+    "consejo": "Respira: toma aire al bajar y suéltalo al empujar. En series largas haz un ritmo constante desde la primera; si arrancas rápido te apagas a la mitad.",
+    "masFacil": "Si no llegas a las repeticiones, apoya las manos en una banca o en la pared y mantén el rango completo.",
+    "resalta": ["brazo","antebrazo","torso"],
+    "cuadros": [
+      { "hombro": [168,106], "cadera": [126,120.5], "cabeza": -14, "mano": [170,149], "doblaCodo": 1, "pie": [68,141], "punta": 90, "ms": 900 },
+      { "hombro": [173,136], "cadera": [130,138], "cabeza": -6, "mano": [170,149], "doblaCodo": 1, "pie": [68,141], "punta": 90, "ms": 900 }
+    ]
+  },
+  "flexion-lenta": {
+    "nombre": "Flexiones lentas",
+    "corto": "flexiones lentas",
+    "grupo": "Empuje",
+    "trabaja": "Pecho, tríceps y control",
+    "segundosPorRep": 4.5,
+    "pasos": [
+      "Misma posición de la flexión normal.",
+      "Baja contando 3 segundos, sin perder la línea del cuerpo.",
+      "Pausa medio segundo cerca del piso.",
+      "Sube normal."
+    ],
+    "errores": [
+      "Acelerar los últimos centímetros.",
+      "Aguantar la respiración toda la serie."
+    ],
+    "consejo": "La bajada lenta fortalece sin necesitar peso. Cuenta en voz alta para no hacer trampa.",
+    "masFacil": "Baja en 2 segundos o apoya las rodillas en la subida.",
+    "resalta": ["brazo","antebrazo","torso"],
+    "cuadros": [
+      { "hombro": [168,106], "cadera": [126,120.5], "cabeza": -14, "mano": [170,149], "doblaCodo": 1, "pie": [68,141], "punta": 90, "ms": 800 },
+      { "hombro": [173,136], "cadera": [130,138], "cabeza": -6, "mano": [170,149], "doblaCodo": 1, "pie": [68,141], "punta": 90, "ms": 2800 }
+    ]
+  },
+  "flexion-pies-en-silla": {
+    "nombre": "Flexiones con pies en una silla",
+    "corto": "flexiones con pies en una silla",
+    "grupo": "Empuje",
+    "trabaja": "Pecho alto y hombros",
+    "segundosPorRep": 2.1,
+    "pasos": [
+      "Pega la silla a la pared para que no se mueva. Apoya las puntas de los pies en el asiento.",
+      "Manos en el piso, cuerpo recto.",
+      "Baja hasta que la frente quede cerca del piso.",
+      "Empuja hasta estirar los brazos."
+    ],
+    "errores": [
+      "Dejar la espalda en hamaca.",
+      "Usar una silla con ruedas o que resbale."
+    ],
+    "consejo": "Es como hacer flexiones con más peso. Prefiere pocas y limpias.",
+    "masFacil": "Usa un escalón más bajo en lugar de la silla.",
+    "resalta": ["brazo","antebrazo","torso"],
+    "utileria": ["silla"],
+    "cuadros": [
+      { "hombro": [165,106], "cadera": [122,105], "cabeza": -2, "mano": [167,149], "doblaCodo": 1, "pie": [60,104], "punta": 90, "ms": 900 },
+      { "hombro": [161,136], "cadera": [119,122.5], "cabeza": 12, "mano": [167,149], "doblaCodo": 1, "pie": [60,104], "punta": 90, "ms": 1000 }
+    ]
+  },
+  "flexion-con-mochila": {
+    "nombre": "Flexiones con mochila",
+    "corto": "flexiones con mochila",
+    "grupo": "Empuje",
+    "trabaja": "Fuerza de empuje",
+    "segundosPorRep": 2.4,
+    "carga": {"paso":1,"inicial":5},
+    "pasos": [
+      "Llena la mochila con libros o botellas y ajústala alta y apretada contra la espalda.",
+      "Haz la flexión completa, sin prisa.",
+      "Si la mochila baila, aprieta más las correas."
+    ],
+    "errores": [
+      "Cargar tanto que recortes el recorrido.",
+      "Dejar que la mochila se deslice hacia la nuca."
+    ],
+    "consejo": "Subir tu fuerza hace que cada flexión normal te cueste menos. Debes terminar cada serie con 1 o 2 repeticiones guardadas.",
+    "masFacil": "Quita peso hasta que todas las repeticiones salgan completas.",
+    "resalta": ["brazo","antebrazo","torso"],
+    "utileria": ["mochila"],
+    "cuadros": [
+      { "hombro": [168,106], "cadera": [126,120.5], "cabeza": -14, "mano": [170,149], "doblaCodo": 1, "pie": [68,141], "punta": 90, "ms": 1000 },
+      { "hombro": [173,136], "cadera": [130,138], "cabeza": -6, "mano": [170,149], "doblaCodo": 1, "pie": [68,141], "punta": 90, "ms": 1200 }
+    ]
+  },
+  "flexion-explosiva": {
+    "nombre": "Flexiones explosivas",
+    "corto": "flexiones explosivas",
+    "grupo": "Empuje",
+    "trabaja": "Potencia de empuje",
+    "segundosPorRep": 2.2,
+    "pasos": [
+      "Baja controlado.",
+      "Empuja el piso lo más rápido que puedas hasta despegar las manos.",
+      "Cae con los codos blandos y absorbe el golpe."
+    ],
+    "errores": [
+      "Caer con los brazos bloqueados.",
+      "Seguir cuando ya no despegas: ahí termina la serie."
+    ],
+    "consejo": "Son pocas y rápidas. Descansa completo: aquí buscas velocidad, no cansancio.",
+    "masFacil": "Hazlas con las manos en una banca firme.",
+    "resalta": ["brazo","antebrazo","torso"],
+    "cuadros": [
+      { "hombro": [173,136], "cadera": [130,138], "cabeza": -6, "mano": [170,149], "doblaCodo": 1, "pie": [68,141], "punta": 90, "ms": 700 },
+      { "hombro": [167,95], "cadera": [126,113], "cabeza": -18, "mano": [169,138], "doblaCodo": 1, "pie": [68,141], "punta": 90, "ms": 260 },
+      { "hombro": [169,112], "cadera": [127,124], "cabeza": -12, "mano": [170,149], "doblaCodo": 1, "pie": [68,141], "punta": 90, "ms": 240 }
+    ]
+  },
+  "abdominal": {
+    "nombre": "Abdominales",
+    "corto": "abdominales",
+    "grupo": "Core",
+    "trabaja": "Abdomen y flexores de cadera",
+    "segundosPorRep": 1.7,
+    "pasos": [
+      "Boca arriba, piernas estiradas y pies cruzados. Brazos cruzados al pecho.",
+      "Sube la espalda y recoge las rodillas al mismo tiempo.",
+      "Lleva los codos a la parte interna de las rodillas.",
+      "Vuelve hasta apoyar toda la espalda y estirar las piernas."
+    ],
+    "errores": [
+      "Separar los brazos del pecho para tomar impulso.",
+      "No apoyar los omóplatos al bajar: no cuenta.",
+      "Tirar del cuello con la barbilla."
+    ],
+    "consejo": "Entrénalos igual que te los van a contar en la prueba. Suelta el aire al subir.",
+    "masFacil": "Deja los pies apoyados y las rodillas dobladas, y sube solo hasta despegar los omóplatos.",
+    "resalta": ["torso"],
+    "cuadros": [
+      { "hombro": [78,142], "cadera": [121,142], "cabeza": 182, "codo": [95,132], "mano": [84,131], "codo2": [95,134], "mano2": [82,134], "pie": [182,139], "doblaRodilla": -1, "punta": -70, "ms": 750 },
+      { "hombro": [92,110], "cadera": [123,141], "cabeza": -128, "codo": [112,109], "mano": [98,103], "codo2": [113,112], "mano2": [97,106], "pie": [157,119], "doblaRodilla": -1, "punta": -40, "ms": 650 }
+    ]
+  },
+  "plancha": {
+    "nombre": "Plancha",
+    "grupo": "Core",
+    "trabaja": "Abdomen y espalda baja",
+    "segundosPorRep": 1,
+    "pasos": [
+      "Antebrazos en el piso, codos debajo de los hombros.",
+      "Cuerpo recto. Aprieta glúteos y mete el ombligo.",
+      "Respira corto y constante sin soltar la tensión."
+    ],
+    "errores": [
+      "Cadera caída.",
+      "Cadera demasiado alta.",
+      "Aguantar la respiración."
+    ],
+    "consejo": "Una plancha corta y apretada sirve más que una larga y floja. Es lo que evita que tu cadera se hunda en el último kilómetro.",
+    "masFacil": "Apoya las rodillas y mantén la línea de rodilla a hombro.",
+    "resalta": ["torso"],
+    "cuadros": [
+      { "hombro": [164,128], "cadera": [121,134], "cabeza": -6, "codo": [164,148], "mano": [184,149], "pie": [60,142], "punta": 90, "ms": 1100 },
+      { "hombro": [164,126.5], "cadera": [121,132], "cabeza": -6, "codo": [164,148], "mano": [184,149], "pie": [60,142], "punta": 90, "ms": 1100 }
+    ]
+  },
+  "plancha-lateral": {
+    "nombre": "Plancha lateral",
+    "grupo": "Core",
+    "trabaja": "Oblicuos y glúteo medio",
+    "segundosPorRep": 2,
+    "pasos": [
+      "De lado, codo debajo del hombro, pies uno sobre otro.",
+      "Sube la cadera hasta hacer una línea recta.",
+      "Aguanta la mitad del tiempo y cambia de lado."
+    ],
+    "errores": [
+      "Dejar que la cadera se vaya hacia atrás.",
+      "Hundir el hombro de apoyo."
+    ],
+    "consejo": "Estabiliza la cadera al correr y cuida la rodilla.",
+    "masFacil": "Dobla las rodillas y apóyate en ellas.",
+    "resalta": ["torso"],
+    "cuadros": [
+      { "hombro": [158,122], "cadera": [114,142], "cabeza": -24, "codo": [162,148], "mano": [181,149], "mano2": [150,82], "doblaCodo2": 1, "pie": [53,146], "punta": 0, "ms": 900 },
+      { "hombro": [159,114], "cadera": [117,127], "cabeza": -18, "codo": [162,148], "mano": [181,149], "mano2": [156,72], "doblaCodo2": 1, "pie": [58,144], "punta": 0, "ms": 900 },
+      { "hombro": [159,113.5], "cadera": [117,126.5], "cabeza": -18, "codo": [162,148], "mano": [181,149], "mano2": [156,72], "doblaCodo2": 1, "pie": [58,144], "punta": 0, "ms": 1500 }
+    ]
+  },
+  "hollow": {
+    "nombre": "Hollow",
+    "grupo": "Core",
+    "trabaja": "Abdomen profundo",
+    "segundosPorRep": 1,
+    "pasos": [
+      "Boca arriba, pega la zona lumbar al piso.",
+      "Despega hombros y piernas estiradas unos 20 cm.",
+      "Aguanta con los brazos junto a las orejas."
+    ],
+    "errores": [
+      "Arquear la espalda baja: si se despega del piso, sube más las piernas.",
+      "Meter la barbilla al pecho."
+    ],
+    "consejo": "Es la base de la calistenia: el mismo bloque firme que necesitas en dominadas y flexiones.",
+    "masFacil": "Dobla las rodillas o deja los brazos a los lados.",
+    "resalta": ["torso"],
+    "cuadros": [
+      { "hombro": [78,142], "cadera": [121,142], "cabeza": 182, "mano": [37,140], "doblaCodo": -1, "pie": [164,142], "doblaRodilla": -1, "punta": 0, "ms": 900 },
+      { "hombro": [80,129], "cadera": [121,142], "cabeza": 200, "mano": [42,113], "doblaCodo": -1, "pie": [178,121], "doblaRodilla": -1, "punta": -30, "ms": 700 },
+      { "hombro": [80,128], "cadera": [121,142], "cabeza": 200, "mano": [42,112], "doblaCodo": -1, "pie": [178,120], "doblaRodilla": -1, "punta": -30, "ms": 1600 }
+    ]
+  },
+  "puente-una-pierna": {
+    "nombre": "Puente de glúteo a una pierna",
+    "corto": "puentes de glúteo",
+    "grupo": "Pierna",
+    "trabaja": "Glúteos e isquiotibiales",
+    "segundosPorRep": 3.4,
+    "porPierna": true,
+    "pasos": [
+      "Boca arriba, un pie apoyado cerca del glúteo y la otra pierna estirada.",
+      "Empuja con el talón y sube la cadera hasta alinear rodilla, cadera y hombro.",
+      "Aprieta el glúteo un segundo arriba y baja lento."
+    ],
+    "errores": [
+      "Subir arqueando la espalda.",
+      "Empujar con la punta del pie."
+    ],
+    "consejo": "Los glúteos son tu motor al correr. Haz todas las repeticiones de un lado y luego cambia.",
+    "masFacil": "Hazlo con los dos pies apoyados.",
+    "resalta": ["muslo","torso"],
+    "cuadros": [
+      { "hombro": [66,143], "cadera": [109,143], "cabeza": 182, "mano": [96,148], "doblaCodo": -1, "pie": [146,143], "doblaRodilla": -1, "punta": 0, "pie2": [166,122], "doblaRodilla2": -1, "punta2": -50, "ms": 900 },
+      { "hombro": [66,143], "cadera": [106,121], "cabeza": 182, "mano": [96,148], "doblaCodo": -1, "pie": [146,143], "doblaRodilla": -1, "punta": 0, "pie2": [160,92], "doblaRodilla2": -1, "punta2": -60, "ms": 900 }
+    ]
+  },
+  "dominada": {
+    "nombre": "Dominadas estrictas",
+    "corto": "dominadas",
+    "grupo": "Tracción",
+    "trabaja": "Espalda y bíceps",
+    "segundosPorRep": 3.5,
+    "sinEquipo": {"ejercicio":"remo-bajo-mesa","factor":3,"minimo":6},
+    "pasos": [
+      "Cuélgate con las palmas hacia adelante, manos algo más abiertas que los hombros.",
+      "Baja los hombros lejos de las orejas antes de tirar.",
+      "Lleva los codos hacia las costillas hasta pasar la barbilla por encima de la barra.",
+      "Baja controlado hasta estirar los brazos."
+    ],
+    "errores": [
+      "Balancearte o patear.",
+      "Quedarte a medio brazo abajo.",
+      "Estirar el cuello para llegar."
+    ],
+    "consejo": "En los entrenamientos deja siempre 1 o 2 en reserva: así progresan más las dominadas. El máximo se busca solo en los controles.",
+    "masFacil": "Haz negativas o pon una banda elástica bajo el pie.",
+    "resalta": ["brazo","antebrazo","torso"],
+    "utileria": ["barra"],
+    "cuadros": [
+      { "hombro": [118,58], "cadera": [117,102], "cabeza": -88, "mano": [122,16], "doblaCodo": 1, "pie": [97,141], "rodilla": [123,131], "punta": 60, "ms": 900 },
+      { "hombro": [114,25], "cadera": [112,69], "cabeza": -80, "mano": [122,16], "doblaCodo": 1, "pie": [95,116], "rodilla": [119,99], "punta": 60, "ms": 900 }
+    ]
+  },
+  "dominada-con-mochila": {
+    "nombre": "Dominadas con mochila",
+    "corto": "dominadas con mochila",
+    "grupo": "Tracción",
+    "trabaja": "Fuerza de tracción",
+    "segundosPorRep": 4.5,
+    "carga": {"paso":1,"inicial":4},
+    "sinEquipo": {"ejercicio":"remo-con-mochila","factor":2,"minimo":6},
+    "pasos": [
+      "Ponte la mochila ajustada con el peso indicado.",
+      "Sube a la barra desde una banca, sin saltar.",
+      "Haz cada repetición completa y controlada.",
+      "Baja de la barra con apoyo, no de golpe."
+    ],
+    "errores": [
+      "Usar impulso.",
+      "Soltarte de la barra con el peso encima."
+    ],
+    "consejo": "Ganar fuerza con pocas repeticiones pesadas hace que las dominadas normales salgan más fáciles.",
+    "masFacil": "Quita peso hasta que la barbilla pase la barra sin trampa.",
+    "resalta": ["brazo","antebrazo","torso"],
+    "utileria": ["barra","mochila"],
+    "cuadros": [
+      { "hombro": [118,58], "cadera": [117,102], "cabeza": -88, "mano": [122,16], "doblaCodo": 1, "pie": [97,141], "rodilla": [123,131], "punta": 60, "ms": 1100 },
+      { "hombro": [114,25], "cadera": [112,69], "cabeza": -80, "mano": [122,16], "doblaCodo": 1, "pie": [95,116], "rodilla": [119,99], "punta": 60, "ms": 1100 }
+    ]
+  },
+  "dominada-negativa": {
+    "nombre": "Negativa de dominada",
+    "corto": "negativas de dominada",
+    "grupo": "Tracción",
+    "trabaja": "Espalda y bíceps, fase de bajada",
+    "segundosPorRep": 7,
+    "sinEquipo": {"ejercicio":"remo-negativo","factor":4,"minimo":4},
+    "pasos": [
+      "Sube con un salto o desde una banca hasta tener la barbilla sobre la barra.",
+      "Baja tan lento como se indique, sin tirones.",
+      "Al estirar los brazos, apoya los pies y repite."
+    ],
+    "errores": [
+      "Caer en la mitad del recorrido.",
+      "Encoger los hombros abajo."
+    ],
+    "consejo": "Bajando soportas más carga que subiendo: es el atajo para sumar dominadas cuando haces menos de 5.",
+    "masFacil": "Ayúdate con un pie apoyado en una silla.",
+    "resalta": ["brazo","antebrazo","torso"],
+    "utileria": ["barra"],
+    "cuadros": [
+      { "hombro": [114,25], "cadera": [112,69], "cabeza": -80, "mano": [122,16], "doblaCodo": 1, "pie": [95,116], "rodilla": [119,99], "punta": 60, "ms": 350 },
+      { "hombro": [116,42], "cadera": [115,86], "cabeza": -84, "mano": [122,16], "doblaCodo": 1, "pie": [96,129], "rodilla": [121,115], "punta": 60, "ms": 1900 },
+      { "hombro": [118,58], "cadera": [117,102], "cabeza": -88, "mano": [122,16], "doblaCodo": 1, "pie": [97,141], "rodilla": [123,131], "punta": 60, "ms": 1500 }
+    ]
+  },
+  "aguante-en-barra": {
+    "nombre": "Aguante arriba en la barra",
+    "grupo": "Tracción",
+    "trabaja": "Fuerza en el punto más difícil",
+    "segundosPorRep": 1,
+    "sinEquipo": {"ejercicio":"remo-aguantado","factor":1.5},
+    "pasos": [
+      "Sube con ayuda hasta la barbilla sobre la barra.",
+      "Codos pegados al cuerpo y pecho cerca de la barra.",
+      "Aguanta el tiempo y baja lento."
+    ],
+    "errores": [
+      "Apoyar la barbilla en la barra.",
+      "Contener la respiración."
+    ],
+    "consejo": "Refuerza los últimos centímetros, donde suele fallar la última dominada.",
+    "masFacil": "Apoya apenas la punta de un pie en una silla.",
+    "resalta": ["brazo","antebrazo","torso"],
+    "utileria": ["barra"],
+    "cuadros": [
+      { "hombro": [114,25], "cadera": [112,69], "cabeza": -80, "mano": [122,16], "doblaCodo": 1, "pie": [95,116], "rodilla": [119,99], "punta": 60, "ms": 700 },
+      { "hombro": [114,26.5], "cadera": [112,70.5], "cabeza": -80, "mano": [122,16], "doblaCodo": 1, "pie": [95,117.5], "rodilla": [119,100.5], "punta": 60, "ms": 700 }
+    ]
+  },
+  "colgado": {
+    "nombre": "Colgado de la barra",
+    "grupo": "Tracción",
+    "trabaja": "Agarre y hombros",
+    "segundosPorRep": 1,
+    "sinEquipo": {"ejercicio":"remo-aguantado","factor":1},
+    "pasos": [
+      "Cuélgate con los brazos estirados.",
+      "Activa: baja un poco los hombros, sin doblar los codos.",
+      "Aguanta respirando tranquilo."
+    ],
+    "errores": [
+      "Colgarte flojo, con los hombros en las orejas.",
+      "Balancearte."
+    ],
+    "consejo": "El agarre es lo primero que falla en una serie larga de dominadas.",
+    "masFacil": "Deja la punta de los pies apoyada en el piso.",
+    "resalta": ["antebrazo","brazo"],
+    "utileria": ["barra"],
+    "cuadros": [
+      { "hombro": [118,58], "cadera": [117,102], "cabeza": -88, "mano": [122,16], "doblaCodo": 1, "pie": [99,141], "rodilla": [122,131], "punta": 60, "ms": 1300 },
+      { "hombro": [118.5,56.5], "cadera": [118,100.5], "cabeza": -88, "mano": [122,16], "doblaCodo": 1, "pie": [101,140], "rodilla": [123,129.5], "punta": 60, "ms": 1300 }
+    ]
+  },
+  "colgado-con-toalla": {
+    "nombre": "Colgado con toalla",
+    "grupo": "Tracción",
+    "trabaja": "Agarre",
+    "segundosPorRep": 1,
+    "sinEquipo": {"ejercicio":"torcer-toalla","factor":1},
+    "pasos": [
+      "Pasa una toalla gruesa por encima de la barra.",
+      "Agarra cada punta con una mano, o las dos juntas.",
+      "Cuélgate con los hombros activos y aprieta fuerte."
+    ],
+    "errores": [
+      "Usar una toalla vieja que se pueda romper.",
+      "Soltarte de golpe."
+    ],
+    "consejo": "La toalla es más gruesa que la barra y te obliga a apretar más.",
+    "masFacil": "Una mano en la barra y otra en la toalla.",
+    "resalta": ["antebrazo","brazo"],
+    "utileria": ["barra","toalla"],
+    "cuadros": [
+      { "hombro": [118,68], "cadera": [117,111], "cabeza": -88, "mano": [122,27], "doblaCodo": 1, "pie": [98,139], "rodilla": [126,137], "punta": 60, "ms": 1300 },
+      { "hombro": [118.5,66.5], "cadera": [118,109.5], "cabeza": -88, "mano": [122,27], "doblaCodo": 1, "pie": [100,138], "rodilla": [127,135.5], "punta": 60, "ms": 1300 }
+    ]
+  },
+  "remo-bajo-mesa": {
+    "nombre": "Remo bajo una mesa",
+    "corto": "remos bajo una mesa",
+    "grupo": "Tracción",
+    "trabaja": "Espalda y bíceps, sin barra",
+    "segundosPorRep": 2.4,
+    "pasos": [
+      "Usa una mesa pesada y firme. Pruébala antes: no debe levantarse ni resbalar.",
+      "Acuéstate debajo con el borde a la altura del pecho y agárralo con las dos manos.",
+      "Cuerpo recto, talones en el piso. Sube el pecho hasta el borde.",
+      "Baja lento hasta estirar los brazos."
+    ],
+    "errores": [
+      "Dejar caer la cadera.",
+      "Tirar con el cuello.",
+      "Usar una mesa de vidrio o liviana."
+    ],
+    "consejo": "Sin mesa segura: amarra una toalla en una puerta cerrada, agárrala y échate hacia atrás.",
+    "masFacil": "Dobla las rodillas y apoya toda la planta del pie.",
+    "resalta": ["brazo","antebrazo","torso"],
+    "utileria": ["mesa"],
+    "cuadros": [
+      { "hombro": [150,131], "cadera": [107,136], "cabeza": -12, "mano": [151,90], "doblaCodo": 1, "pie": [46,143], "punta": -80, "ms": 800 },
+      { "hombro": [146,107], "cadera": [104,122], "cabeza": -24, "codo": [156,122], "mano": [151,90], "pie": [46,143], "punta": -80, "ms": 800 }
+    ]
+  },
+  "remo-con-mochila": {
+    "nombre": "Remo lento con mochila",
+    "corto": "remos con mochila",
+    "grupo": "Tracción",
+    "trabaja": "Fuerza de tracción, sin barra",
+    "segundosPorRep": 4.5,
+    "carga": {"paso":1,"inicial":5},
+    "pasos": [
+      "Mesa firme y mochila ajustada al pecho.",
+      "Sube en 1 segundo hasta tocar el borde.",
+      "Baja en 3 segundos."
+    ],
+    "errores": [
+      "Recortar el recorrido.",
+      "Dejar caer la cadera."
+    ],
+    "consejo": "La mochila va adelante para que no toque el piso.",
+    "masFacil": "Hazlo sin mochila.",
+    "resalta": ["brazo","antebrazo","torso"],
+    "utileria": ["mesa","mochila"],
+    "cuadros": [
+      { "hombro": [150,131], "cadera": [107,136], "cabeza": -12, "mano": [151,90], "doblaCodo": 1, "pie": [46,143], "punta": -80, "ms": 2400 },
+      { "hombro": [146,107], "cadera": [104,122], "cabeza": -24, "codo": [156,122], "mano": [151,90], "pie": [46,143], "punta": -80, "ms": 900 }
+    ]
+  },
+  "remo-negativo": {
+    "nombre": "Remo con bajada de 5 segundos",
+    "corto": "remos bajando en 5 s",
+    "grupo": "Tracción",
+    "trabaja": "Fase de bajada, sin barra",
+    "segundosPorRep": 6,
+    "pasos": [
+      "Sube el pecho hasta el borde de la mesa.",
+      "Baja contando 5 segundos completos.",
+      "Repite sin descansar en el piso."
+    ],
+    "errores": [
+      "Soltarte al final.",
+      "Doblar la cadera para ayudarte."
+    ],
+    "consejo": "Es el equivalente de las negativas de dominada cuando no tienes barra.",
+    "masFacil": "Baja en 3 segundos.",
+    "resalta": ["brazo","antebrazo","torso"],
+    "utileria": ["mesa"],
+    "cuadros": [
+      { "hombro": [146,107], "cadera": [104,122], "cabeza": -24, "codo": [156,122], "mano": [151,90], "pie": [46,143], "punta": -80, "ms": 700 },
+      { "hombro": [150,131], "cadera": [107,136], "cabeza": -12, "mano": [151,90], "doblaCodo": 1, "pie": [46,143], "punta": -80, "ms": 3400 }
+    ]
+  },
+  "remo-aguantado": {
+    "nombre": "Remo aguantado",
+    "grupo": "Tracción",
+    "trabaja": "Espalda y agarre, sin barra",
+    "segundosPorRep": 1,
+    "pasos": [
+      "Sube el pecho al borde de la mesa.",
+      "Aprieta los omóplatos y aguanta el tiempo."
+    ],
+    "errores": [
+      "Bajar a mitad del tiempo.",
+      "Encoger los hombros."
+    ],
+    "consejo": "Respira corto. Si tiemblas, vas bien.",
+    "masFacil": "Dobla las rodillas.",
+    "resalta": ["brazo","antebrazo","torso"],
+    "utileria": ["mesa"],
+    "cuadros": [
+      { "hombro": [146,107], "cadera": [104,122], "cabeza": -24, "codo": [156,122], "mano": [151,90], "pie": [46,143], "punta": -80, "ms": 700 },
+      { "hombro": [146,108.5], "cadera": [104,123], "cabeza": -24, "codo": [156,123], "mano": [151,90], "pie": [46,143], "punta": -80, "ms": 700 }
+    ]
+  },
+  "torcer-toalla": {
+    "nombre": "Retorcer una toalla mojada",
+    "grupo": "Agarre",
+    "trabaja": "Antebrazos y agarre",
+    "segundosPorRep": 1,
+    "pasos": [
+      "Toalla mojada y doblada, brazos al frente.",
+      "Retuerce con fuerza hacia un lado y aguanta 2 segundos.",
+      "Cambia de sentido."
+    ],
+    "errores": [
+      "Hacerlo sin apretar.",
+      "Encoger los hombros."
+    ],
+    "consejo": "Reemplaza el colgado con toalla cuando no hay barra.",
+    "masFacil": "Usa una toalla más delgada.",
+    "resalta": ["antebrazo"],
+    "utileria": ["toallaEnManos"],
+    "cuadros": [
+      { "hombro": [104,40], "cadera": [104,83], "cabeza": -90, "mano": [138,58], "doblaCodo": 1, "mano2": [150,66], "doblaCodo2": 1, "pie": [104,143], "punta": 0, "pie2": [112,143], "punta2": 0, "ms": 600 },
+      { "hombro": [104,40], "cadera": [104,83], "cabeza": -90, "mano": [138,66], "doblaCodo": 1, "mano2": [150,58], "doblaCodo2": 1, "pie": [104,143], "punta": 0, "pie2": [112,143], "punta2": 0, "ms": 600 }
+    ]
+  },
+  "power-clean": {
+    "nombre": "Power clean",
+    "corto": "power cleans",
+    "grupo": "Potencia",
+    "trabaja": "Cadera, piernas y espalda",
+    "segundosPorRep": 5,
+    "carga": {"paso":2.5,"inicial":20},
+    "sinEquipo": {"ejercicio":"sentadilla-con-salto","factor":2.5,"minimo":6},
+    "pasos": [
+      "Pies al ancho de la cadera, barra pegada a la espinilla, espalda firme y brazos estirados.",
+      "Levanta con las piernas, con la barra siempre cerca del cuerpo.",
+      "Al pasar la rodilla, extiende la cadera de golpe y encoge los hombros.",
+      "Mete los codos rápido hacia adelante y recibe la barra en los hombros con las rodillas dobladas."
+    ],
+    "errores": [
+      "Tirar con los brazos antes de extender la cadera.",
+      "Espalda redonda al salir del piso.",
+      "Recibir la barra con los codos abajo."
+    ],
+    "consejo": "Es velocidad, no fuerza bruta: si la barra sube lenta, quita peso. Sube la carga solo cuando todas las repeticiones se ven iguales. Pide a alguien que te grabe de lado.",
+    "masFacil": "Empieza desde la cadera (hang clean) o haz sentadillas con salto.",
+    "resalta": ["muslo","torso"],
+    "utileria": ["disco"],
+    "cuadros": [
+      { "hombro": [122,91], "cadera": [88,112], "cabeza": -40, "mano": [125,132], "doblaCodo": 1, "pie": [112,143], "doblaRodilla": -1, "punta": 0, "ms": 700 },
+      { "hombro": [112,34], "cadera": [112,78], "cabeza": -92, "mano": [119,75], "doblaCodo": 1, "pie": [112,137], "doblaRodilla": -1, "punta": 35, "ms": 380 },
+      { "hombro": [110,54], "cadera": [98,96], "cabeza": -86, "codo": [130,62], "mano": [121,52], "pie": [112,143], "doblaRodilla": -1, "punta": 0, "ms": 260 },
+      { "hombro": [110,39], "cadera": [110,83], "cabeza": -90, "codo": [131,47], "mano": [122,38], "pie": [112,143], "doblaRodilla": -1, "punta": 0, "ms": 600 },
+      { "hombro": [110,39], "cadera": [110,83], "cabeza": -90, "codo": [131,47], "mano": [122,38], "pie": [112,143], "doblaRodilla": -1, "punta": 0, "ms": 500 }
+    ]
+  },
+  "sentadilla-con-barra": {
+    "nombre": "Sentadilla con barra",
+    "corto": "sentadillas con barra",
+    "grupo": "Pierna",
+    "trabaja": "Cuádriceps y glúteos",
+    "segundosPorRep": 4,
+    "carga": {"paso":2.5,"inicial":30},
+    "sinEquipo": {"ejercicio":"sentadilla-bulgara","factor":1.5,"minimo":6},
+    "pasos": [
+      "Barra sobre la parte alta de la espalda, no en el cuello. Pies al ancho de hombros.",
+      "Toma aire y aprieta el abdomen.",
+      "Baja sentándote entre los talones hasta que el muslo quede paralelo al piso.",
+      "Sube empujando el piso con todo el pie."
+    ],
+    "errores": [
+      "Rodillas que se van hacia adentro.",
+      "Levantar los talones.",
+      "Redondear la espalda abajo."
+    ],
+    "consejo": "Usa un rack con topes. La última serie debe costarte, pero con técnica limpia.",
+    "masFacil": "Sentadilla con una mochila abrazada al pecho.",
+    "resalta": ["muslo"],
+    "utileria": ["discoEnHombros"],
+    "cuadros": [
+      { "hombro": [110,40], "cadera": [110,83], "cabeza": -88, "mano": [104,42], "codo": [97,56], "pie": [112,143], "doblaRodilla": -1, "punta": 0, "ms": 1000 },
+      { "hombro": [116,80], "cadera": [88,113], "cabeza": -62, "mano": [108,80], "codo": [99,94], "pie": [112,143], "doblaRodilla": -1, "punta": 0, "ms": 1100 }
+    ]
+  },
+  "sentadilla-bulgara": {
+    "nombre": "Sentadilla búlgara",
+    "corto": "sentadillas búlgaras",
+    "grupo": "Pierna",
+    "trabaja": "Una pierna a la vez: glúteo y cuádriceps",
+    "segundosPorRep": 5.6,
+    "porPierna": true,
+    "carga": {"paso":1,"inicial":5},
+    "pasos": [
+      "Empeine del pie de atrás sobre una banca o silla firme.",
+      "El pie de adelante, a un paso largo.",
+      "Baja recto hasta que la rodilla de atrás quede cerca del piso.",
+      "Sube empujando con el talón de adelante."
+    ],
+    "errores": [
+      "Ponerte muy cerca de la banca.",
+      "Rodilla de adelante hacia adentro.",
+      "Impulsarte con la pierna de atrás."
+    ],
+    "consejo": "Haz todas las repeticiones de una pierna y cambia. Corrige la diferencia entre piernas, algo clave para correr.",
+    "masFacil": "Hazla sin peso y agárrate de una pared.",
+    "resalta": ["muslo"],
+    "utileria": ["banca","mochila"],
+    "cuadros": [
+      { "hombro": [113,46], "cadera": [111,89], "cabeza": -86, "mano": [118,86], "doblaCodo": 1, "pie": [136,143], "doblaRodilla": -1, "punta": 0, "pie2": [66,108], "doblaRodilla2": -1, "punta2": 150, "ms": 1000 },
+      { "hombro": [116,72], "cadera": [106,114], "cabeza": -80, "mano": [122,112], "doblaCodo": 1, "pie": [136,143], "doblaRodilla": -1, "punta": 0, "pie2": [66,108], "doblaRodilla2": -1, "punta2": 150, "ms": 1000 }
+    ]
+  },
+  "talones": {
+    "nombre": "Elevación de talón a una pierna",
+    "corto": "elevaciones de talón",
+    "grupo": "Pierna",
+    "trabaja": "Pantorrilla y tendón de Aquiles",
+    "segundosPorRep": 3,
+    "porPierna": true,
+    "pasos": [
+      "Media planta en un escalón, talón en el aire. Una mano en la pared solo para equilibrio.",
+      "Sube hasta la punta en 1 segundo.",
+      "Baja en 2 segundos hasta sentir estiramiento."
+    ],
+    "errores": [
+      "Rebotar abajo.",
+      "Doblar la rodilla para ayudarte."
+    ],
+    "consejo": "La pantorrilla recibe el golpe de cada zancada. Este ejercicio la prepara.",
+    "masFacil": "Hazlo con los dos pies.",
+    "resalta": ["pantorrilla"],
+    "utileria": ["escalon","pared"],
+    "cuadros": [
+      { "hombro": [104,34], "cadera": [106,77], "cabeza": -90, "mano": [146,48], "doblaCodo": 1, "pie": [107,138], "doblaRodilla": -1, "punta": 0, "pie2": [92,112], "doblaRodilla2": -1, "punta2": 80, "ms": 1100 },
+      { "hombro": [107,24], "cadera": [109,67], "cabeza": -90, "mano": [146,42], "doblaCodo": 1, "pie": [111,127], "doblaRodilla": -1, "punta": 42, "pie2": [95,102], "doblaRodilla2": -1, "punta2": 80, "ms": 700 }
+    ]
+  },
+  "saltitos": {
+    "nombre": "Saltitos de tobillo",
+    "corto": "saltitos de tobillo",
+    "grupo": "Pliometría",
+    "trabaja": "Rebote del tobillo",
+    "segundosPorRep": 0.6,
+    "pasos": [
+      "De pie, rodillas casi rectas.",
+      "Rebota con los tobillos, saltos bajos y rápidos.",
+      "Toca el piso el menor tiempo posible."
+    ],
+    "errores": [
+      "Doblar mucho las rodillas.",
+      "Caer con el talón."
+    ],
+    "consejo": "Hazlos sobre tierra, pasto o pista, no sobre cemento. Es el mismo rebote que usas al correr.",
+    "masFacil": "Hazlos sin despegar del todo.",
+    "resalta": ["pantorrilla"],
+    "cuadros": [
+      { "hombro": [110,40], "cadera": [110,83], "cabeza": -90, "mano": [118,78], "doblaCodo": 1, "pie": [110,143], "doblaRodilla": -1, "punta": 0, "ms": 190 },
+      { "hombro": [110,26], "cadera": [110,69], "cabeza": -90, "mano": [122,62], "doblaCodo": 1, "pie": [110,129], "doblaRodilla": -1, "punta": 48, "ms": 230 }
+    ]
+  },
+  "sentadilla-con-salto": {
+    "nombre": "Sentadilla con salto",
+    "corto": "sentadillas con salto",
+    "grupo": "Pliometría",
+    "trabaja": "Potencia de piernas",
+    "segundosPorRep": 3,
+    "pasos": [
+      "Baja a media sentadilla con los brazos atrás.",
+      "Salta lo más alto que puedas lanzando los brazos.",
+      "Cae suave, primero la punta y luego el talón, con las rodillas dobladas.",
+      "Acomódate y repite."
+    ],
+    "errores": [
+      "Caer con las piernas rígidas.",
+      "Rodillas que se juntan al caer."
+    ],
+    "consejo": "Cada salto es al máximo. Si ya no saltas alto, termina la serie.",
+    "masFacil": "Haz la sentadilla rápida y solo sube a puntas.",
+    "resalta": ["muslo","pantorrilla"],
+    "cuadros": [
+      { "hombro": [110,42], "cadera": [110,85], "cabeza": -90, "mano": [112,84], "doblaCodo": 1, "pie": [112,143], "doblaRodilla": -1, "punta": 0, "ms": 420 },
+      { "hombro": [118,76], "cadera": [90,109], "cabeza": -60, "mano": [88,98], "doblaCodo": 1, "pie": [112,143], "doblaRodilla": -1, "punta": 0, "ms": 480 },
+      { "hombro": [114,17], "cadera": [112,61], "cabeza": -88, "mano": [151,-3], "doblaCodo": 1, "pie": [112,122], "doblaRodilla": -1, "punta": 62, "ms": 300 },
+      { "hombro": [117,66], "cadera": [94,102], "cabeza": -66, "mano": [120,104], "doblaCodo": 1, "pie": [112,143], "doblaRodilla": -1, "punta": 0, "ms": 330 }
+    ]
+  },
+  "salto-al-cajon": {
+    "nombre": "Salto al cajón",
+    "corto": "saltos al cajón",
+    "grupo": "Pliometría",
+    "trabaja": "Potencia de piernas",
+    "segundosPorRep": 4,
+    "sinEquipo": {"ejercicio":"salto-al-escalon","factor":1},
+    "pasos": [
+      "Párate a un pie de distancia de un cajón firme.",
+      "Baja un poco, lanza los brazos y salta.",
+      "Cae suave con todo el pie sobre el cajón.",
+      "Baja caminando, nunca saltando hacia atrás."
+    ],
+    "errores": [
+      "Elegir un cajón tan alto que caigas encogido.",
+      "Aterrizar con el talón fuera."
+    ],
+    "consejo": "La altura correcta es la que te permite caer casi parado. Vale más saltar bien que alto.",
+    "masFacil": "Usa un escalón o una banca baja.",
+    "resalta": ["muslo","pantorrilla"],
+    "utileria": ["caja"],
+    "cuadros": [
+      { "hombro": [84,46], "cadera": [82,89], "cabeza": -88, "mano": [88,86], "doblaCodo": 1, "pie": [86,143], "doblaRodilla": -1, "punta": 0, "ms": 420 },
+      { "hombro": [96,76], "cadera": [68,109], "cabeza": -60, "mano": [66,96], "doblaCodo": 1, "pie": [88,143], "doblaRodilla": -1, "punta": 0, "ms": 460 },
+      { "hombro": [132,34], "cadera": [118,76], "cabeza": -78, "mano": [169,15], "doblaCodo": 1, "pie": [140,108], "doblaRodilla": -1, "punta": 10, "ms": 320 },
+      { "hombro": [170,50], "cadera": [150,88], "cabeza": -68, "mano": [186,72], "doblaCodo": 1, "pie": [168,113], "doblaRodilla": -1, "punta": 0, "ms": 260 },
+      { "hombro": [168,18], "cadera": [166,61], "cabeza": -88, "mano": [172,58], "doblaCodo": 1, "pie": [168,113], "doblaRodilla": -1, "punta": 0, "ms": 520 }
+    ]
+  },
+  "salto-al-escalon": {
+    "nombre": "Salto a un escalón",
+    "corto": "saltos a un escalón",
+    "grupo": "Pliometría",
+    "trabaja": "Potencia de piernas",
+    "segundosPorRep": 4,
+    "pasos": [
+      "Busca un escalón o banca firme que no resbale.",
+      "Baja un poco, lanza los brazos y salta.",
+      "Cae suave y completo sobre el escalón.",
+      "Baja caminando."
+    ],
+    "errores": [
+      "Usar una superficie mojada.",
+      "Bajar de un salto."
+    ],
+    "consejo": "Si el escalón es bajo, compensa saltando más alto de lo necesario.",
+    "masFacil": "Sube con un paso rápido y alterna piernas.",
+    "resalta": ["muslo","pantorrilla"],
+    "utileria": ["caja"],
+    "cuadros": [
+      { "hombro": [84,46], "cadera": [82,89], "cabeza": -88, "mano": [88,86], "doblaCodo": 1, "pie": [86,143], "doblaRodilla": -1, "punta": 0, "ms": 420 },
+      { "hombro": [96,76], "cadera": [68,109], "cabeza": -60, "mano": [66,96], "doblaCodo": 1, "pie": [88,143], "doblaRodilla": -1, "punta": 0, "ms": 460 },
+      { "hombro": [132,34], "cadera": [118,76], "cabeza": -78, "mano": [169,15], "doblaCodo": 1, "pie": [140,108], "doblaRodilla": -1, "punta": 10, "ms": 320 },
+      { "hombro": [170,50], "cadera": [150,88], "cabeza": -68, "mano": [186,72], "doblaCodo": 1, "pie": [168,113], "doblaRodilla": -1, "punta": 0, "ms": 260 },
+      { "hombro": [168,18], "cadera": [166,61], "cabeza": -88, "mano": [172,58], "doblaCodo": 1, "pie": [168,113], "doblaRodilla": -1, "punta": 0, "ms": 520 }
+    ]
+  },
+  "salto-de-caida": {
+    "nombre": "Salto de caída",
+    "corto": "saltos de caída",
+    "grupo": "Pliometría",
+    "trabaja": "Reacción y rebote",
+    "segundosPorRep": 5,
+    "sinEquipo": {"ejercicio":"salto-de-caida-bajo","factor":1},
+    "pasos": [
+      "Párate en un cajón de 30 cm.",
+      "Déjate caer con un paso, sin saltar hacia abajo.",
+      "Apenas tocas el piso, salta hacia arriba.",
+      "Cae suave y vuelve a subir caminando."
+    ],
+    "errores": [
+      "Quedarte pegado al piso.",
+      "Hundirte en sentadilla profunda al caer."
+    ],
+    "consejo": "Es de los saltos más intensos: siempre fresco, al inicio, en piso plano. Si te molesta la rodilla o el Aquiles, cámbialo por saltitos de tobillo.",
+    "masFacil": "Usa un escalón de 15 a 20 cm.",
+    "resalta": ["muslo","pantorrilla"],
+    "utileria": ["cajaAtras"],
+    "cuadros": [
+      { "hombro": [62,15], "cadera": [62,58], "cabeza": -90, "mano": [66,56], "doblaCodo": 1, "pie": [62,119], "doblaRodilla": -1, "punta": 0, "ms": 600 },
+      { "hombro": [92,24], "cadera": [90,67], "cabeza": -88, "mano": [104,50], "doblaCodo": 1, "pie": [98,126], "doblaRodilla": -1, "punta": 20, "ms": 380 },
+      { "hombro": [124,58], "cadera": [108,98], "cabeza": -72, "mano": [104,96], "doblaCodo": 1, "pie": [120,143], "doblaRodilla": -1, "punta": 0, "ms": 220 },
+      { "hombro": [124,14], "cadera": [122,58], "cabeza": -90, "mano": [161,-6], "doblaCodo": 1, "pie": [122,119], "doblaRodilla": -1, "punta": 62, "ms": 260 },
+      { "hombro": [125,64], "cadera": [106,101], "cabeza": -68, "mano": [128,102], "doblaCodo": 1, "pie": [120,143], "doblaRodilla": -1, "punta": 0, "ms": 320 }
+    ]
+  },
+  "salto-de-caida-bajo": {
+    "nombre": "Salto de caída desde un escalón",
+    "corto": "saltos de caída",
+    "grupo": "Pliometría",
+    "trabaja": "Reacción y rebote",
+    "segundosPorRep": 5,
+    "pasos": [
+      "Párate en un escalón de 15 a 20 cm.",
+      "Da un paso al frente y déjate caer.",
+      "Apenas tocas el piso, salta hacia arriba.",
+      "Cae suave."
+    ],
+    "errores": [
+      "Pausar en el piso.",
+      "Caer con las rodillas hacia adentro."
+    ],
+    "consejo": "Siempre en piso plano y seco. Pocas repeticiones y perfectas.",
+    "masFacil": "Cámbialo por saltitos de tobillo.",
+    "resalta": ["muslo","pantorrilla"],
+    "utileria": ["cajaAtras"],
+    "cuadros": [
+      { "hombro": [62,15], "cadera": [62,58], "cabeza": -90, "mano": [66,56], "doblaCodo": 1, "pie": [62,119], "doblaRodilla": -1, "punta": 0, "ms": 600 },
+      { "hombro": [92,24], "cadera": [90,67], "cabeza": -88, "mano": [104,50], "doblaCodo": 1, "pie": [98,126], "doblaRodilla": -1, "punta": 20, "ms": 380 },
+      { "hombro": [124,58], "cadera": [108,98], "cabeza": -72, "mano": [104,96], "doblaCodo": 1, "pie": [120,143], "doblaRodilla": -1, "punta": 0, "ms": 220 },
+      { "hombro": [124,14], "cadera": [122,58], "cabeza": -90, "mano": [161,-6], "doblaCodo": 1, "pie": [122,119], "doblaRodilla": -1, "punta": 62, "ms": 260 },
+      { "hombro": [125,64], "cadera": [106,101], "cabeza": -68, "mano": [128,102], "doblaCodo": 1, "pie": [120,143], "doblaRodilla": -1, "punta": 0, "ms": 320 }
+    ]
+  },
+  "salto-largo": {
+    "nombre": "Salto largo",
+    "corto": "saltos largos",
+    "grupo": "Pliometría",
+    "trabaja": "Potencia hacia adelante",
+    "segundosPorRep": 4,
+    "pasos": [
+      "Pies juntos, brazos atrás y rodillas dobladas.",
+      "Salta hacia adelante lanzando los brazos.",
+      "Cae con los dos pies y aguanta 1 segundo quieto."
+    ],
+    "errores": [
+      "Caer y seguir de largo.",
+      "Caer con las rodillas rectas."
+    ],
+    "consejo": "Mide tu mejor salto una vez al mes: es una forma simple de ver si ganas potencia.",
+    "masFacil": "Salta a la mitad de tu máximo.",
+    "resalta": ["muslo","pantorrilla"],
+    "cuadros": [
+      { "hombro": [62,76], "cadera": [34,109], "cabeza": -60, "mano": [32,98], "doblaCodo": 1, "pie": [56,143], "doblaRodilla": -1, "punta": 0, "ms": 520 },
+      { "hombro": [120,40], "cadera": [98,78], "cabeza": -60, "mano": [157,21], "doblaCodo": 1, "pie": [104,130], "doblaRodilla": -1, "punta": 40, "ms": 300 },
+      { "hombro": [162,60], "cadera": [134,92], "cabeza": -56, "mano": [202,49], "doblaCodo": 1, "pie": [172,132], "doblaRodilla": -1, "punta": -15, "ms": 240 },
+      { "hombro": [190,82], "cadera": [160,112], "cabeza": -56, "mano": [208,98], "doblaCodo": 1, "pie": [182,143], "doblaRodilla": -1, "punta": 0, "ms": 260 },
+      { "hombro": [190,82], "cadera": [160,112], "cabeza": -56, "mano": [208,98], "doblaCodo": 1, "pie": [182,143], "doblaRodilla": -1, "punta": 0, "ms": 700 }
+    ]
+  },
+  "salto-una-pierna": {
+    "nombre": "Saltos a una pierna",
+    "corto": "saltos a una pierna",
+    "grupo": "Pliometría",
+    "trabaja": "Tobillo, cadera y equilibrio",
+    "segundosPorRep": 2.4,
+    "porPierna": true,
+    "pasos": [
+      "Sobre una pierna, rodilla apenas doblada.",
+      "Salta bajo y rápido hacia arriba o avanzando.",
+      "Cae en el mismo pie, estable, y sigue."
+    ],
+    "errores": [
+      "Dejar caer la cadera del lado libre.",
+      "Girar la rodilla hacia adentro."
+    ],
+    "consejo": "Correr es saltar de una pierna a la otra. Empieza bajito y solo en piso parejo.",
+    "masFacil": "Agárrate de una pared con una mano.",
+    "resalta": ["pantorrilla","muslo"],
+    "cuadros": [
+      { "hombro": [112,44], "cadera": [110,87], "cabeza": -88, "mano": [126,74], "doblaCodo": 1, "pie": [112,143], "doblaRodilla": -1, "punta": 0, "pie2": [92,118], "doblaRodilla2": -1, "punta2": 70, "ms": 260 },
+      { "hombro": [112,26], "cadera": [110,69], "cabeza": -88, "mano": [128,48], "doblaCodo": 1, "pie": [112,129], "doblaRodilla": -1, "punta": 48, "pie2": [96,94], "doblaRodilla2": -1, "punta2": 70, "ms": 270 }
+    ]
+  },
+  "sentadilla": {
+    "nombre": "Sentadilla al aire",
+    "corto": "sentadillas",
+    "grupo": "Pierna",
+    "trabaja": "Cuádriceps y glúteos",
+    "segundosPorRep": 1.7,
+    "pasos": [
+      "Pies al ancho de hombros, puntas un poco abiertas.",
+      "Siéntate hacia atrás y abajo con el pecho alto.",
+      "Baja hasta que la cadera quede a la altura de la rodilla.",
+      "Sube apretando glúteos."
+    ],
+    "errores": [
+      "Levantar los talones.",
+      "Rodillas hacia adentro.",
+      "Bajar solo un cuarto."
+    ],
+    "consejo": "En los circuitos busca un ritmo que puedas mantener de la primera a la última ronda.",
+    "masFacil": "Siéntate en una silla y levántate.",
+    "resalta": ["muslo"],
+    "cuadros": [
+      { "hombro": [110,42], "cadera": [110,85], "cabeza": -90, "mano": [114,84], "doblaCodo": 1, "pie": [112,143], "doblaRodilla": -1, "punta": 0, "ms": 700 },
+      { "hombro": [116,80], "cadera": [88,113], "cabeza": -62, "mano": [158,82], "doblaCodo": 1, "pie": [112,143], "doblaRodilla": -1, "punta": 0, "ms": 700 }
+    ]
+  },
+  "swing": {
+    "nombre": "Swing",
+    "corto": "swings",
+    "grupo": "Potencia",
+    "trabaja": "Glúteos, isquios y agarre",
+    "segundosPorRep": 1.9,
+    "carga": {"paso":2,"inicial":12},
+    "pasos": [
+      "Pies algo más abiertos que los hombros. Pesa o mochila con las dos manos.",
+      "Lleva la cadera hacia atrás con la espalda plana; la pesa pasa entre las piernas.",
+      "Extiende la cadera de golpe: la pesa sube sola hasta el pecho.",
+      "Deja que vuelva y repite."
+    ],
+    "errores": [
+      "Convertirlo en sentadilla.",
+      "Levantar con los brazos.",
+      "Echar la espalda hacia atrás arriba."
+    ],
+    "consejo": "La fuerza sale de la cadera. Con mochila, agárrala de las asas y ciérrala bien.",
+    "masFacil": "Peso muerto con la mochila, sin balanceo.",
+    "resalta": ["muslo","torso"],
+    "utileria": ["pesa"],
+    "cuadros": [
+      { "hombro": [122,76], "cadera": [84,97], "cabeza": -32, "mano": [96,108], "doblaCodo": 1, "pie": [108,143], "doblaRodilla": -1, "punta": 0, "ms": 620 },
+      { "hombro": [108,41], "cadera": [111,84], "cabeza": -92, "mano": [149,46], "doblaCodo": 1, "pie": [110,143], "doblaRodilla": -1, "punta": 0, "ms": 480 }
+    ]
+  },
+  "burpee": {
+    "nombre": "Burpee",
+    "corto": "burpees",
+    "grupo": "Cuerpo completo",
+    "trabaja": "Resistencia y potencia",
+    "segundosPorRep": 4.2,
+    "pasos": [
+      "Baja las manos al piso y lanza los pies atrás.",
+      "Haz una flexión: el pecho toca el piso.",
+      "Recoge los pies hacia las manos.",
+      "Salta con los brazos arriba."
+    ],
+    "errores": [
+      "Hundir la cadera en la plancha.",
+      "Caer con las piernas rígidas."
+    ],
+    "consejo": "Respira en cada burpee y mantén un ritmo parejo. Es mejor lento y sin parar que rápido con pausas.",
+    "masFacil": "Entra y sal caminando, sin salto.",
+    "resalta": ["brazo","antebrazo","torso","muslo"],
+    "cuadros": [
+      { "hombro": [132,44], "cadera": [130,87], "cabeza": -90, "mano": [134,84], "doblaCodo": 1, "pie": [132,143], "doblaRodilla": -1, "punta": 0, "ms": 420 },
+      { "hombro": [142,94], "cadera": [112,120], "cabeza": -40, "mano": [150,148], "doblaCodo": 1, "pie": [128,143], "doblaRodilla": -1, "punta": 10, "ms": 380 },
+      { "hombro": [148,106], "cadera": [106,120.5], "cabeza": -14, "mano": [150,149], "doblaCodo": 1, "pie": [48,141], "doblaRodilla": -1, "punta": 90, "ms": 330 },
+      { "hombro": [153,136], "cadera": [110,138], "cabeza": -6, "mano": [150,149], "doblaCodo": 1, "pie": [48,141], "doblaRodilla": -1, "punta": 90, "ms": 330 },
+      { "hombro": [148,106], "cadera": [106,120.5], "cabeza": -14, "mano": [150,149], "doblaCodo": 1, "pie": [48,141], "doblaRodilla": -1, "punta": 90, "ms": 330 },
+      { "hombro": [142,94], "cadera": [112,120], "cabeza": -40, "mano": [150,148], "doblaCodo": 1, "pie": [128,143], "doblaRodilla": -1, "punta": 10, "ms": 330 },
+      { "hombro": [134,20], "cadera": [132,64], "cabeza": -90, "mano": [147,-20], "doblaCodo": 1, "pie": [132,125], "doblaRodilla": -1, "punta": 62, "ms": 380 }
+    ]
+  },
+  "lubricacion": {
+    "nombre": "Lubricación articular",
+    "grupo": "Calentamiento",
+    "trabaja": "Preparar tobillos, rodillas, cadera y hombros",
+    "pasos": [
+      "Tobillos: 10 círculos por lado.",
+      "Rodillas y cadera: 10 círculos amplios.",
+      "Hombros: 10 círculos hacia adelante y 10 hacia atrás.",
+      "Termina con 5 sentadillas suaves."
+    ],
+    "errores": [
+      "Hacer estiramientos largos antes de correr rápido: déjalos para después."
+    ],
+    "consejo": "Un minuto basta. El resto del calentamiento es el trote progresivo o las primeras repeticiones suaves.",
+    "resalta": ["brazo","antebrazo"],
+    "cuadros": [
+      { "hombro": [110,40], "cadera": [110,83], "cabeza": -90, "mano": [152.5,37], "doblaCodo": 1, "pie": [110,143], "doblaRodilla": -1, "punta": 0, "ms": 420 },
+      { "hombro": [110,40], "cadera": [110,83], "cabeza": -90, "mano": [112,-1], "doblaCodo": 1, "pie": [110,143], "doblaRodilla": -1, "punta": 0, "ms": 420 },
+      { "hombro": [110,40], "cadera": [110,83], "cabeza": -90, "mano": [70,42], "doblaCodo": 1, "pie": [110,143], "doblaRodilla": -1, "punta": 0, "ms": 420 },
+      { "hombro": [110,40], "cadera": [110,83], "cabeza": -90, "mano": [108,81], "doblaCodo": 1, "pie": [110,143], "doblaRodilla": -1, "punta": 0, "ms": 420 }
+    ]
+  },
+  "trote": {
+    "nombre": "Trote suave",
+    "grupo": "Carrera",
+    "trabaja": "Base aeróbica",
+    "pasos": [
+      "Paso corto y relajado, casi en silencio.",
+      "Debes poder hablar en frases completas.",
+      "Si te falta el aire, baja el ritmo o camina 30 segundos."
+    ],
+    "errores": [
+      "Correrlo a ritmo medio: cansa y no aporta lo que buscas.",
+      "Mirar el ritmo en lugar de escuchar tu respiración."
+    ],
+    "consejo": "Con calor el pulso sube solo. Que el trote salga lento no significa que vayas mal.",
+    "masFacil": "Alterna 3 minutos de trote y 1 caminando.",
+    "resalta": ["muslo","pantorrilla"],
+    "carrera": 1
+  },
+  "recta": {
+    "nombre": "Rectas",
+    "grupo": "Carrera",
+    "trabaja": "Velocidad relajada",
+    "pasos": [
+      "Acelera poco a poco durante 15 segundos hasta ir rápido.",
+      "Suelta hombros y mandíbula, sube la rodilla.",
+      "Vuelve caminando hasta recuperar el aliento."
+    ],
+    "errores": [
+      "Salir en esprint total.",
+      "Tensar cuello y puños."
+    ],
+    "consejo": "Son pocas y te enseñan a correr rápido sin gastar. Busca una parte plana.",
+    "masFacil": "Haz 10 segundos en lugar de 15.",
+    "resalta": ["muslo","pantorrilla"],
+    "carrera": 1.7
+  },
+  "intervalo": {
+    "nombre": "Intervalos",
+    "grupo": "Carrera",
+    "trabaja": "VO2máx y velocidad",
+    "pasos": [
+      "La primera repetición, la más controlada.",
+      "Mantén el mismo tiempo en todas; la última puede ser la más rápida.",
+      "En la pausa camina, no te sientes."
+    ],
+    "errores": [
+      "Quemar la primera y arrastrar las demás.",
+      "Recortar la pausa para terminar antes."
+    ],
+    "consejo": "Si dos repeticiones seguidas salen fuera del rango, corta ahí: ya hiciste el trabajo.",
+    "masFacil": "Quita una o dos repeticiones y mantén el ritmo.",
+    "resalta": ["muslo","pantorrilla"],
+    "carrera": 1.5
+  },
+  "umbral": {
+    "nombre": "Ritmo umbral",
+    "grupo": "Carrera",
+    "trabaja": "Aguante a ritmo fuerte",
+    "pasos": [
+      "Entra al ritmo despacio: el primer minuto es el más lento.",
+      "Respiración fuerte pero estable; puedes decir frases cortas.",
+      "Termina sintiendo que podrías hacer un minuto más."
+    ],
+    "errores": [
+      "Salir más rápido que el rango y pagarlo al final.",
+      "Convertirlo en carrera."
+    ],
+    "consejo": "Es el entrenamiento que más te acerca a tu meta de carrera.",
+    "masFacil": "Parte cada bloque en dos con 1 minuto de trote en medio.",
+    "resalta": ["muslo","pantorrilla"],
+    "carrera": 1.3
+  },
+  "prueba-de-carrera": {
+    "nombre": "Cómo correr la prueba",
+    "grupo": "Carrera",
+    "trabaja": "Estrategia de la prueba",
+    "pasos": [
+      "Primer kilómetro: contenido, a tu ritmo meta o 3 segundos más lento.",
+      "En medio: mantén el ritmo. Pégate a alguien que vaya parejo.",
+      "Último kilómetro: sube el esfuerzo, no el ritmo.",
+      "Últimos 200 metros: todo."
+    ],
+    "errores": [
+      "Salir con el grupo de adelante si no es tu ritmo.",
+      "Beber mucha agua justo antes."
+    ],
+    "consejo": "En una pista de 400 m, apréndete tu tiempo por vuelta y revísalo cada vez que pases por la salida.",
+    "resalta": ["muslo","pantorrilla"],
+    "carrera": 1.5
+  }
+}

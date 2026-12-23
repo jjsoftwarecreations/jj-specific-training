@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nombre">JJ Specific Training</string>
+    <string name="widget">Sesión de hoy</string>
+
+    <color name="papel">#FFFFFF</color>
+    <color name="tinta">#12242E</color>
+    <color name="tinta_suave">#4A606B</color>
+    <color name="magenta">#B01E68</color>
+    <color name="icono">#B01E68</color>
+
+    <style name="Tema" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/papel</item>
+        <item name="android:colorAccent">@color/magenta</item>
+        <item name="android:statusBarColor">@color/papel</item>
+        <item name="android:navigationBarColor">@color/papel</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

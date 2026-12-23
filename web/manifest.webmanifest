@@ -1,0 +1,15 @@
+{
+  "name": "JJ Specific Training",
+  "short_name": "JJ Training",
+  "description": "Un plan de entrenamiento armado para tu prueba física, con cronómetro guiado por voz.",
+  "lang": "es-EC",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "iconos/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "iconos/icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "iconos/icono-relleno-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

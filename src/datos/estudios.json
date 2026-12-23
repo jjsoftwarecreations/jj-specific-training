@@ -1,0 +1,65 @@
+[
+  {
+    "tema": "Formar el hábito",
+    "hallazgo": "En promedio pasaron 66 días hasta que una acción nueva salió sola. Faltar un día suelto no dañó el proceso.",
+    "autores": "Lally y otros, 2010",
+    "enlace": "https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit",
+    "enElPlan": "Las primeras semanas son cortas, y la racha no se castiga por una sesión a medias."
+  },
+  {
+    "tema": "Cuántos días por semana",
+    "hallazgo": "Entrenar al menos cuatro veces por semana durante seis semanas fue el mínimo para formar el hábito en personas nuevas en un gimnasio.",
+    "autores": "Kaushal y Rhodes, 2015",
+    "enlace": "https://pubmed.ncbi.nlm.nih.gov/25851609/",
+    "enElPlan": "La app cuenta tus semanas seguidas con cuatro sesiones o más."
+  },
+  {
+    "tema": "Intervalos",
+    "hallazgo": "Ocho semanas de intervalos de 4 minutos subieron 7,2 % el consumo máximo de oxígeno, más que correr suave o a ritmo medio con el mismo trabajo.",
+    "autores": "Helgerud y otros, 2007",
+    "enlace": "https://pubmed.ncbi.nlm.nih.gov/17414804/",
+    "enElPlan": "Hay una sesión de intervalos por semana."
+  },
+  {
+    "tema": "Mucho suave, poco fuerte",
+    "hallazgo": "Dos grupos mejoraron en 10 km. El que corrió casi todo suave mejoró algo más, 5,0 % contra 3,6 %, aunque la diferencia no fue significativa.",
+    "autores": "Muñoz y otros, 2014",
+    "enlace": "https://pubmed.ncbi.nlm.nih.gov/23752040/",
+    "enElPlan": "El trote suave tiene su propio día."
+  },
+  {
+    "tema": "Saltos para correr mejor",
+    "hallazgo": "Seis semanas de saltos mejoraron el tiempo en 2,4 km de corredores de competencia.",
+    "autores": "Ramírez-Campillo y otros, 2014",
+    "enlace": "https://doi.org/10.1519/JSC.0b013e3182a1f44c",
+    "enElPlan": "Los saltos van al inicio, con las piernas frescas."
+  },
+  {
+    "tema": "Fuerza para correr mejor",
+    "hallazgo": "Las cargas altas, los saltos y su combinación pueden bajar el gasto de energía al correr.",
+    "autores": "Llanos-Lagos y otros, 2024",
+    "enlace": "https://link.springer.com/article/10.1007/s40279-023-01978-y",
+    "enElPlan": "El día de tracción también trabaja las piernas."
+  },
+  {
+    "tema": "Dominadas sin llegar al límite",
+    "hallazgo": "Cortar la serie cuando la velocidad cae una cuarta parte rindió igual o mejor que seguir hasta que cae a la mitad.",
+    "autores": "Sánchez-Moreno y otros, 2020",
+    "enlace": "https://doi.org/10.1519/JSC.0000000000003500",
+    "enElPlan": "Las series piden la mitad de tu máximo."
+  },
+  {
+    "tema": "Sin saltos de distancia",
+    "hallazgo": "Correr un día más de 10 % por encima de tu carrera más larga de los últimos 30 días se asoció con más lesiones, en 5205 corredores.",
+    "autores": "Frandsen y otros, 2025",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12421110",
+    "enElPlan": "Fuera de los controles, ninguna carrera del plan pasa de ese 10 %."
+  },
+  {
+    "tema": "Descargar antes de la prueba",
+    "hallazgo": "Dos semanas con 41 a 60 % menos volumen, sin bajar la intensidad, fue lo que más mejoró el rendimiento.",
+    "autores": "Bosquet y otros, 2007",
+    "enlace": "https://pubmed.ncbi.nlm.nih.gov/17762369/",
+    "enElPlan": "Las últimas dos semanas bajan el volumen y mantienen el ritmo."
+  }
+]

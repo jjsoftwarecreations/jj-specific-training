@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="papel">#0B1C26</color>
+    <color name="tinta">#E4EEF2</color>
+    <color name="tinta_suave">#9DB3BE</color>
+    <color name="magenta">#EE8DBB</color>
+
+    <style name="Tema" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/papel</item>
+        <item name="android:colorAccent">@color/magenta</item>
+        <item name="android:statusBarColor">@color/papel</item>
+        <item name="android:navigationBarColor">@color/papel</item>
+    </style>
+</resources>
