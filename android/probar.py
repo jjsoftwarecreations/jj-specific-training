@@ -52,7 +52,7 @@ def espera(patron, tipo='', segundos=90):
                 return texto, centro
         if time.monotonic() > limite:
             foto('fallo')
-            print(shell(f'logcat -d -t 80 AndroidRuntime:E chromium:E ActivityManager:W *:S'))
+            print(shell('logcat -d -t 80 AndroidRuntime:E chromium:E *:S'))
             sys.exit(f'No apareció «{patron}». En pantalla: {[texto for _, texto, _ in visto][:40]}')
         time.sleep(1)
 

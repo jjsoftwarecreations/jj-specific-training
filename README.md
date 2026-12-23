@@ -71,7 +71,7 @@ bash android/armar.sh   # opcional: arma el APK (JDK y SDK de Android 34 o super
 - **Del plan:** 84 metas distintas, de quien no hace una dominada a quien hace 18. En todas: una sesión por fecha, cantidades posibles, día libre antes de medirse, descarga al final y ninguna carrera más de 10 % sobre la más larga de los últimos 30 días.
 - **Del cronómetro:** avisos, pausas, teléfono dormido y retomar después de cerrar la app.
 - **De las pantallas:** recorren la app ya armada como una persona. Entrenan los diez tipos de sesión de principio a fin, con equipo, sin equipo y en versión corta.
-- **En Android:** en emuladores con Android 12 y 15 empieza una sesión, apaga la pantalla, comprueba que el cronómetro siguió, cierra la app de golpe, la retoma y guarda. En Android 8, sin actualizar, comprueba que avise qué falta.
+- **En Android:** en emuladores con Android 13, 14 y 15 empieza una sesión, apaga la pantalla, comprueba que el cronómetro siguió, cierra la app de golpe, la retoma y guarda. En Android 8, sin actualizar, comprueba que avise qué falta.
 
 Corren en GitHub Actions. Si pasan, la demo se publica sola.
 
