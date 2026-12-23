@@ -4,6 +4,7 @@ pantalla, comprueba que el cronómetro siguió, cierra la app de golpe y la reto
 Uso: python3 android/probar.py jj-specific-training.apk [carpeta para las capturas]
 """
 
+import os
 import re
 import subprocess
 import sys
@@ -45,8 +46,15 @@ def en_pantalla():
 def falla(problema):
     """Termina con una foto, los errores del teléfono y por qué Android cerró la app, si la cerró."""
     foto('fallo')
-    print(shell('logcat -d -b crash'))
-    print(shell(f'dumpsys activity exit-info {PAQUETE}'))
+    cierre = shell(f'dumpsys activity exit-info {PAQUETE}')
+    print(shell('logcat -d -b crash'), cierre, sep='\n')
+    if 'DEPENDENCY DIED' in cierre:
+        # En un emulador nuevo, los servicios de Google se actualizan solos y Android cierra las apps que los usan.
+        print(f'{problema}\nAndroid cerró la app al reiniciar los servicios de Google: se prueba de nuevo.', flush=True)
+        tecla('WAKEUP')
+        shell('wm dismiss-keyguard')
+        adb('uninstall', PAQUETE)
+        os.execv(sys.executable, [sys.executable, *sys.argv])
     sys.exit(problema)
 
 
