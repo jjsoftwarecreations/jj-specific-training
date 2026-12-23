@@ -28,7 +28,7 @@ La demostración abre con una persona inventada, a mitad de su plan.
 
 ## Cómo está hecho
 
-JavaScript sin framework, empaquetado con esbuild en **una sola página de 235 KB** con letras, figuras y datos adentro. Esa misma página es la versión web y la que muestra la app de Android.
+JavaScript sin framework, empaquetado con esbuild en **una sola página de 236 KB** con letras, figuras y datos adentro. Esa misma página es la versión web y la que muestra la app de Android.
 
 ```
 src/datos/          los ejercicios, con los cuadros de su animación, y los estudios, en JSON
@@ -52,7 +52,7 @@ Tres decisiones que sostienen el resto:
 - **El cronómetro no cuenta, compara horas.** Si el teléfono se duerme, al despertar recorre los pasos que ya se cumplieron y se detiene donde hace falta tocar.
 - **Nada queda en el aire.** Se guarda cada cinco segundos y al cambiar de paso. Si la app se cierra a mitad de la sesión, o justo después, lo hecho espera ahí.
 
-El APK pesa 192 KB y se arma sin Gradle: [`armar.sh`](android/armar.sh) usa directamente las herramientas del SDK. No pide permiso de internet.
+El APK pesa menos de 200 KB y se arma sin Gradle: [`armar.sh`](android/armar.sh) usa directamente las herramientas del SDK. No pide permiso de internet.
 
 ## Usarlo en tu equipo
 
@@ -79,7 +79,7 @@ Corren en GitHub Actions. Si pasan, la demo se publica sola.
 
 JJ Specific Training turns a date, today's marks and target marks into a full training plan (4–30 weeks, 3–6 days a week) for a 3, 5 or 10 km run plus push-ups, sit-ups and pull-ups. Every session runs on a full-screen timer: colour tells work from rest, an animated figure shows the exercise, and a voice announces what comes next. Checkpoints every four weeks feed back into the plan. Each session also has a no-equipment and a 10-minute version.
 
-It is a single 235 KB page built with vanilla JavaScript and esbuild, installable as a PWA and wrapped in a 192 KB Android app with a foreground service, reminders and a home-screen widget. The plan generator is a pure function tested against 84 different goals; the timer is driven by timestamps, so it survives a sleeping phone or a killed app. No accounts, no network permission.
+It is a single 236 KB page built with vanilla JavaScript and esbuild, installable as a PWA and wrapped in an Android app under 200 KB with a foreground service, reminders and a home-screen widget. The plan generator is a pure function tested against 84 different goals; the timer is driven by timestamps, so it survives a sleeping phone or a killed app. No accounts, no network permission.
 
 ---
 
